@@ -75,7 +75,9 @@ public class DelivA {
 		}
 	// Complete the path string with return node and total distance, printing it .
 		pathBuilder.append(allNodes.get(0).getAbbrev());
-		System.out.println("Path " + pathBuilder+ " has distance "+totalDistance+ ".");
+		String result = pathBuilder + " has distance " + totalDistance + ".";
+		System.out.println(result);
+		output.println(result);
 		
 
 		
